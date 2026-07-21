@@ -1,0 +1,695 @@
+/* ============================================
+   CURRÍCULO - ESTILO TRADICIONAL
+   Formato clássico para impressão e PDF
+   ============================================ */
+
+/* ===== RESET & BASE ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background: #e8ecf1;
+  color: #1a1a2e;
+  line-height: 1.5;
+  padding: 2rem 1rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #1a56db;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 210mm;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: #1a1a2e;
+  color: #ffffff;
+  padding: 2.2rem 2.5rem 1.8rem;
+  position: relative;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.header-info h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  margin-bottom: 0.2rem;
+  color: #ffffff;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.header-info .title {
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: #94a3b8;
+  margin-bottom: 1rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.header-info .contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.header-info .contact-row a,
+.header-info .contact-row span {
+  color: #cbd5e1;
+  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color 0.2s;
+}
+
+.header-info .contact-row a:hover {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.header-info .contact-row svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.header-photo {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: #2d2d5e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+  border: 3px solid #4a4a8a;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 2.2fr;
+  gap: 0;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  background: #f8f9fb;
+  padding: 1.8rem 1.8rem 2.2rem;
+  border-right: 1px solid #e2e5ea;
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.sidebar .section + .section {
+  margin-top: 1.5rem;
+}
+
+.sidebar .section-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #1a56db;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid #dce0e8;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Perfil text */
+.profile-text {
+  font-size: 0.78rem;
+  color: #334155;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.profile-text strong {
+  color: #1a1a2e;
+}
+
+/* Info list */
+.info-list {
+  list-style: none;
+}
+.info-list li {
+  font-size: 0.78rem;
+  color: #334155;
+  padding: 0.2rem 0;
+  line-height: 1.5;
+}
+
+/* Tags / Skills */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.tags .tag {
+  background: #ffffff;
+  border: 1px solid #dce0e8;
+  color: #1a1a2e;
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+  transition: all 0.15s;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+.tags .tag.highlight {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+  color: #1a56db;
+  font-weight: 600;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content {
+  padding: 1.8rem 2rem 2.2rem;
+}
+
+.main-content .section + .section {
+  margin-top: 1.5rem;
+}
+
+.main-content .section-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1a56db;
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid #dce0e8;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Resumo */
+.resumo-text {
+  font-size: 0.82rem;
+  color: #334155;
+  line-height: 1.65;
+  margin-bottom: 0.4rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.resumo-text strong {
+  color: #1a1a2e;
+}
+.resumo-text:last-child {
+  margin-bottom: 0;
+}
+
+/* Experiência */
+.exp-item {
+  margin-bottom: 1.2rem;
+  page-break-inside: avoid;
+}
+.exp-item:last-child {
+  margin-bottom: 0;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
+  margin-bottom: 0.2rem;
+}
+
+.exp-header .exp-company {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  max-width: 100%;
+}
+
+.exp-header .exp-company .exp-role {
+  font-weight: 500;
+  color: #475569;
+  font-size: 0.85rem;
+  white-space: normal;
+}
+
+.exp-header .exp-date {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #64748b;
+  white-space: normal;
+}
+
+.exp-item ul {
+  list-style: none;
+  margin-top: 0.3rem;
+}
+
+.exp-item ul li {
+  font-size: 0.78rem;
+  color: #334155;
+  padding: 0.12rem 0 0.12rem 1rem;
+  position: relative;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.exp-item ul li::before {
+  content: "\2022";
+  color: #1a56db;
+  font-weight: 700;
+  position: absolute;
+  left: 0;
+}
+
+/* Projetos */
+.project-item {
+  margin-bottom: 1rem;
+  page-break-inside: avoid;
+}
+.project-item:last-child {
+  margin-bottom: 0;
+}
+
+.project-item .project-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 0.1rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.project-item .project-meta {
+  font-size: 0.72rem;
+  color: #475569;
+  font-weight: 500;
+  margin-bottom: 0.15rem;
+}
+
+.project-item .project-desc {
+  font-size: 0.78rem;
+  color: #334155;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Formação */
+.edu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.8rem;
+  margin-bottom: 0.5rem;
+}
+.edu-item:last-child {
+  margin-bottom: 0;
+}
+
+.edu-item .edu-course {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.edu-item .edu-institution {
+  font-size: 0.78rem;
+  color: #475569;
+}
+
+.edu-item .edu-date {
+  font-size: 0.72rem;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+/* Certificações */
+.cert-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.8rem;
+}
+.cert-list .cert-item {
+  font-size: 0.78rem;
+  color: #334155;
+  background: #f1f5f9;
+  padding: 0.12rem 0.5rem;
+  border-radius: 3px;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* ===== TOP BAR / PRINT BUTTON ===== */
+.top-bar {
+  text-align: right;
+  padding: 0.8rem 2rem;
+  background: #f8f9fb;
+  border-bottom: 1px solid #e2e5ea;
+}
+
+.top-bar .btn-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 210mm;
+  margin: 0 auto;
+}
+
+.top-bar .back-link {
+  font-size: 0.78rem;
+  color: #475569;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  transition: color 0.2s;
+}
+
+.top-bar .back-link:hover {
+  color: #1a56db;
+  text-decoration: none;
+}
+
+.top-bar .back-link svg {
+  width: 14px;
+  height: 14px;
+}
+
+.print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1a1a2e;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.print-btn:hover {
+  background: #1a56db;
+  color: #ffffff;
+  border-color: #1a56db;
+  transform: translateY(-1px);
+}
+
+.print-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  body {
+    padding: 0.8rem;
+  }
+
+  .header {
+    padding: 1.2rem 1.2rem 1rem;
+  }
+
+  .header-content {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .header-photo {
+    align-self: flex-start;
+    width: 70px;
+    height: 70px;
+    font-size: 1.6rem;
+  }
+
+  .header-info h1 {
+    font-size: 1.4rem;
+  }
+
+  .header-info .contact-row {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #e2e5ea;
+    padding: 1rem 1.2rem 1.2rem;
+  }
+
+  .main-content {
+    padding: 1rem 1.2rem 1.5rem;
+  }
+
+  .top-bar {
+    padding: 0.6rem 1.2rem;
+  }
+
+  .top-bar .btn-container {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* ===== PRINT ===== */
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+    font-size: 9.5px;
+    line-height: 1.3;
+  }
+
+  .top-bar {
+    display: none !important;
+  }
+
+  .container {
+    box-shadow: none;
+    max-width: 100%;
+  }
+
+  .container > div:last-child {
+    display: none !important;
+  }
+
+  .header {
+    padding: 0.7rem 1.2rem 0.6rem;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .header-info h1 {
+    font-size: 1.3rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .header-info .title {
+    font-size: 0.75rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .header-info .contact-row {
+    gap: 0.2rem 0.8rem;
+    margin-top: 0.2rem;
+  }
+
+  .header-info .contact-row a,
+  .header-info .contact-row span {
+    font-size: 0.65rem;
+  }
+
+  .header-photo {
+    width: 55px;
+    height: 55px;
+    font-size: 1.3rem;
+    border-width: 2px;
+  }
+
+  .sidebar {
+    padding: 0.6rem 0.8rem 0.8rem;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .main-content {
+    padding: 0.6rem 0.9rem 0.8rem;
+  }
+
+  .sidebar .section + .section {
+    margin-top: 0.5rem;
+  }
+
+  .main-content .section + .section {
+    margin-top: 0.5rem;
+  }
+
+  .section-title {
+    font-size: 0.6rem !important;
+    margin-bottom: 0.3rem !important;
+    padding-bottom: 0.15rem !important;
+  }
+
+  .exp-item {
+    margin-bottom: 0.5rem;
+  }
+
+  .exp-item ul {
+    margin-top: 0.15rem;
+  }
+
+  .exp-item ul li {
+    font-size: 0.65rem;
+    padding: 0.04rem 0 0.04rem 0.7rem;
+    line-height: 1.35;
+  }
+
+  .tags .tag,
+  .tags .tag.highlight {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .profile-text,
+  .resumo-text,
+  .project-desc,
+  .edu-item .edu-course {
+    font-size: 0.65rem;
+  }
+
+  .resumo-text {
+    font-size: 0.65rem;
+    line-height: 1.35;
+    margin-bottom: 0;
+  }
+
+  .tags .tag {
+    font-size: 0.55rem;
+    padding: 0.06rem 0.3rem;
+  }
+
+  .project-item {
+    margin-bottom: 0.4rem;
+  }
+
+  .project-item .project-title {
+    font-size: 0.7rem;
+    margin-bottom: 0;
+  }
+
+  .project-item .project-meta {
+    font-size: 0.6rem;
+    margin-bottom: 0.08rem;
+  }
+
+  .project-item .project-desc {
+    font-size: 0.65rem;
+    line-height: 1.3;
+  }
+
+  .exp-header .exp-company {
+    font-size: 0.75rem;
+  }
+
+  .exp-header .exp-company .exp-role {
+    font-size: 0.68rem;
+  }
+
+  .exp-header .exp-date {
+    font-size: 0.6rem;
+  }
+
+  .edu-item {
+    margin-bottom: 0.25rem;
+  }
+
+  .edu-item .edu-course {
+    font-size: 0.7rem;
+  }
+
+  .edu-item .edu-institution {
+    font-size: 0.65rem;
+  }
+
+  .edu-item .edu-date {
+    font-size: 0.6rem;
+  }
+
+  .sidebar .profile-text {
+    font-size: 0.65rem;
+    line-height: 1.35;
+  }
+
+  .sidebar .info-list li {
+    font-size: 0.62rem;
+    padding: 0.1rem 0;
+    line-height: 1.3;
+  }
+
+  .cert-list .cert-item {
+    font-size: 0.62rem;
+    padding: 0.06rem 0.35rem;
+  }
+
+  .project-item .project-meta {
+    font-size: 0.6rem;
+  }
+}
