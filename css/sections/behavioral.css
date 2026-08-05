@@ -1,0 +1,57 @@
+/* ============================================
+   BEHAVIORAL
+   ============================================ */
+#behavioral {
+  background: var(--bg-secondary);
+}
+.behav-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.behav-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.2rem;
+  transition: all 0.3s var(--ease-out);
+}
+.behav-card:hover {
+  border-color: var(--green-200);
+  box-shadow: var(--shadow-sm);
+  transform: translateY(-2px);
+}
+.behav-card .bc-icon {
+  font-size: 1.3rem;
+  margin-bottom: 0.3rem;
+}
+.behav-card .bc-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.15rem;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+.behav-card .bc-desc {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* ============================================
+   RESPONSIVE — behavioral
+   ============================================ */
+@media (max-width: 900px) {
+  .behav-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .behav-grid {
+    grid-template-columns: 1fr;
+  }
+}

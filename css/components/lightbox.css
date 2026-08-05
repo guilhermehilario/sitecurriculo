@@ -1,0 +1,135 @@
+/* ============================================
+   LIGHTBOX — galeria de capturas
+   ============================================ */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s var(--ease-out), visibility 0.3s;
+}
+.lightbox.open {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(9, 9, 11, 0.88);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+.lightbox-content {
+  position: relative;
+  z-index: 1;
+  max-width: min(1100px, 92vw);
+  width: 100%;
+}
+.lightbox-figure {
+  margin: 0;
+}
+.lightbox-figure img {
+  width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: var(--shadow-xl);
+}
+.lightbox-figure figcaption {
+  text-align: center;
+  color: var(--gray-300);
+  font-size: 0.82rem;
+  margin-top: 0.6rem;
+  font-family: var(--font-mono);
+}
+.lightbox-close {
+  position: absolute;
+  top: -2.6rem;
+  right: 0;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.lightbox-close:hover {
+  background: var(--green-600);
+}
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.05rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+.lightbox-nav:hover {
+  background: var(--green-600);
+  border-color: var(--green-600);
+}
+.lightbox-prev {
+  left: -3.4rem;
+}
+.lightbox-next {
+  right: -3.4rem;
+}
+.lightbox-counter {
+  position: absolute;
+  bottom: -2.1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--gray-300);
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.15rem 0.7rem;
+  border-radius: 100px;
+}
+
+/* ============================================
+   RESPONSIVE — lightbox
+   ============================================ */
+@media (max-width: 768px) {
+  .lightbox {
+    padding: 1rem;
+  }
+  .lightbox-prev {
+    left: 0;
+  }
+  .lightbox-next {
+    right: 0;
+  }
+  .lightbox-nav {
+    top: auto;
+    bottom: 0.8rem;
+    transform: none;
+    background: rgba(9, 9, 11, 0.7);
+  }
+  .lightbox-close {
+    top: -0.4rem;
+  }
+  .lightbox-counter {
+    bottom: -1.9rem;
+    font-size: 0.72rem;
+  }
+}

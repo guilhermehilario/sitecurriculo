@@ -1,0 +1,38 @@
+/* ============================================
+   ATS / KEYWORDS
+   ============================================ */
+.ats-section {
+  background: var(--gray-950);
+  color: #fff;
+}
+.ats-section .section-label {
+  color: var(--green-400);
+}
+.ats-section .section-label::before {
+  background: var(--green-500);
+}
+.ats-section .section-title {
+  color: #fff;
+}
+.ats-section .section-title .highlight {
+  background: linear-gradient(135deg, #86efac, #4ade80);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.ats-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+.ats-tags .tag {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: var(--gray-300);
+}
+.ats-tags .tag:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--green-500);
+  color: #fff;
+}

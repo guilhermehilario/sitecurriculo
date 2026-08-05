@@ -1,0 +1,57 @@
+/* ============================================
+   PRINT STYLES — impressão do portfólio
+   ============================================ */
+@media print {
+  .navbar {
+    display: none;
+  }
+  .hero {
+    min-height: auto;
+    padding: 2rem 0;
+  }
+  .hero .bg-grid,
+  .hero .bg-glow {
+    display: none;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .section-padding {
+    padding: 1.5rem 0;
+  }
+  .project-card,
+  .skill-group,
+  .behav-card,
+  .edu-card,
+  .highlight-card,
+  .exp-card,
+  .career-timeline-card {
+    break-inside: avoid;
+  }
+  .exp-card .exp-dot {
+    border-color: #333;
+  }
+  .exp-card .exp-dot::after {
+    background: #333;
+  }
+  .cert-item,
+  .tag {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .ats-section {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .pdf-float-btn {
+    display: none;
+  }
+  .lightbox {
+    display: none;
+  }
+  .project-card-featured .pc-gallery,
+  .project-card-featured .pc-links {
+    display: none;
+  }
+}
