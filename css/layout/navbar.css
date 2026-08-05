@@ -1,0 +1,119 @@
+/* ============================================
+   NAVBAR
+   ============================================ */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 0 2rem;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1px solid transparent;
+  transition: all 0.4s var(--ease-smooth);
+}
+.navbar.scrolled {
+  border-bottom-color: var(--border);
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.04);
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0;
+}
+.navbar .logo {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+.navbar .logo span {
+  color: var(--accent);
+}
+.navbar .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+.navbar .nav-links a {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s var(--ease-out);
+}
+.navbar .nav-links a:hover {
+  color: var(--text-primary);
+  background: var(--gray-100);
+}
+.navbar .nav-links .btn-primary {
+  background: var(--green-600);
+  color: #fff;
+  padding: 0.45rem 1.2rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+.navbar .nav-links .btn-primary:hover {
+  background: var(--green-700);
+  color: #fff;
+}
+.navbar .mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  padding: 4px;
+  color: var(--text-primary);
+  border-radius: var(--radius-sm);
+}
+.navbar .mobile-toggle:hover {
+  background: var(--gray-100);
+}
+.navbar .mobile-toggle svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* ============================================
+   RESPONSIVE — navbar
+   ============================================ */
+@media (max-width: 768px) {
+  .navbar .nav-links {
+    display: none;
+  }
+  .navbar .mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbar .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(16px);
+    padding: 1rem;
+    border-bottom: 1px solid var(--border);
+    gap: 0.25rem;
+  }
+  .navbar .nav-links.open a {
+    width: 100%;
+    padding: 0.6rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar .logo {
+    font-size: 0.95rem;
+  }
+}
