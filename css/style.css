@@ -2,17 +2,17 @@
    DESIGN SYSTEM
    ============================================ */
 :root {
-  /* Primary palette - Nubank inspired purple */
-  --purple-50: #f5f3ff;
-  --purple-100: #ede9fe;
-  --purple-200: #ddd6fe;
-  --purple-300: #c4b5fd;
-  --purple-400: #a78bfa;
-  --purple-500: #8b5cf6;
-  --purple-600: #7c3aed;
-  --purple-700: #6d28d9;
-  --purple-800: #5b21b6;
-  --purple-900: #4c1d95;
+  /* Primary palette - green */
+  --green-50: #f0fdf4;
+  --green-100: #dcfce7;
+  --green-200: #bbf7d0;
+  --green-300: #86efac;
+  --green-400: #4ade80;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+  --green-700: #15803d;
+  --green-800: #166534;
+  --green-900: #14532d;
 
   /* Dark palette - Amazon inspired */
   --gray-50: #fafafa;
@@ -33,10 +33,10 @@
   --text-tertiary: var(--gray-400);
   --bg-primary: #ffffff;
   --bg-secondary: var(--gray-50);
-  --bg-tertiary: var(--purple-50);
-  --accent: var(--purple-600);
-  --accent-light: var(--purple-400);
-  --accent-dark: var(--purple-900);
+  --bg-tertiary: var(--green-50);
+  --accent: var(--green-600);
+  --accent-light: var(--green-400);
+  --accent-dark: var(--green-900);
   --border: var(--gray-200);
   --border-light: var(--gray-100);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
@@ -49,7 +49,7 @@
   --radius-xl: 24px;
 
   /* Typography */
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", "Fira Code", monospace;
 
   /* Transitions */
@@ -124,9 +124,9 @@ ol {
   font-weight: 500;
   padding: 0.25rem 0.7rem;
   border-radius: 100px;
-  background: var(--purple-50);
-  color: var(--purple-700);
-  border: 1px solid var(--purple-200);
+  background: var(--green-50);
+  color: var(--green-700);
+  border: 1px solid var(--green-200);
   transition: all 0.25s var(--ease-out);
   cursor: default;
   white-space: normal;
@@ -135,8 +135,8 @@ ol {
   max-width: 100%;
 }
 .tag:hover {
-  background: var(--purple-100);
-  border-color: var(--purple-300);
+  background: var(--green-100);
+  border-color: var(--green-300);
   transform: translateY(-1px);
 }
 .tag-tech {
@@ -149,13 +149,13 @@ ol {
   border-color: var(--gray-300);
 }
 .tag-accent {
-  background: var(--purple-600);
+  background: var(--green-600);
   color: #fff;
-  border-color: var(--purple-600);
+  border-color: var(--green-600);
 }
 .tag-accent:hover {
-  background: var(--purple-700);
-  border-color: var(--purple-700);
+  background: var(--green-700);
+  border-color: var(--green-700);
 }
 
 /* Section headers */
@@ -189,7 +189,7 @@ ol {
   word-break: break-word;
 }
 .section-title .highlight {
-  background: linear-gradient(135deg, var(--purple-600), var(--purple-400));
+  background: linear-gradient(135deg, var(--green-600), var(--green-400));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -287,14 +287,14 @@ ol {
   background: var(--gray-100);
 }
 .navbar .nav-links .btn-primary {
-  background: var(--purple-600);
+  background: var(--green-600);
   color: #fff;
   padding: 0.45rem 1.2rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
 }
 .navbar .nav-links .btn-primary:hover {
-  background: var(--purple-700);
+  background: var(--green-700);
   color: #fff;
 }
 .navbar .mobile-toggle {
@@ -362,8 +362,8 @@ ol {
   font-size: 0.8rem;
   font-weight: 500;
   color: var(--accent);
-  background: var(--purple-50);
-  border: 1px solid var(--purple-200);
+  background: var(--green-50);
+  border: 1px solid var(--green-200);
   padding: 0.35rem 1rem;
   border-radius: 100px;
   margin-bottom: 1.5rem;
@@ -394,7 +394,7 @@ ol {
   color: var(--text-primary);
 }
 .hero h1 .gradient-text {
-  background: linear-gradient(135deg, var(--purple-600), var(--purple-400), #6366f1);
+  background: linear-gradient(135deg, var(--green-600), var(--green-400), #22c55e);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -428,11 +428,11 @@ ol {
   font-family: var(--font-sans);
 }
 .hero .hero-actions .btn-primary {
-  background: var(--purple-600);
+  background: var(--green-600);
   color: #fff;
 }
 .hero .hero-actions .btn-primary:hover {
-  background: var(--purple-700);
+  background: var(--green-700);
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(124, 58, 237, 0.25);
 }
@@ -447,10 +447,10 @@ ol {
 .hero .hero-actions .btn-pdf {
   background: transparent;
   color: var(--accent);
-  border: 2px solid var(--purple-200);
+  border: 2px solid var(--green-200);
 }
 .hero .hero-actions .btn-pdf:hover {
-  background: var(--purple-50);
+  background: var(--green-50);
   border-color: var(--accent);
   transform: translateY(-2px);
 }
@@ -529,7 +529,7 @@ ol {
   transition: all 0.3s var(--ease-out);
 }
 .about-highlights .highlight-card:hover {
-  border-color: var(--purple-300);
+  border-color: var(--green-300);
   box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
@@ -585,7 +585,7 @@ ol {
   height: 24px;
   border-radius: 50%;
   background: #fff;
-  border: 2px solid var(--purple-400);
+  border: 2px solid var(--green-400);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -595,7 +595,7 @@ ol {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--purple-600);
+  background: var(--green-600);
 }
 .exp-card .exp-header {
   display: flex;
@@ -688,7 +688,7 @@ ol {
   transition: all 0.3s var(--ease-out);
 }
 .skill-group:hover {
-  border-color: var(--purple-200);
+  border-color: var(--green-200);
   box-shadow: var(--shadow-md);
 }
 .skill-group .sg-header {
@@ -705,7 +705,7 @@ ol {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  background: var(--purple-50);
+  background: var(--green-50);
   border-radius: var(--radius-sm);
 }
 .skill-group .sg-header .sg-name {
@@ -756,12 +756,12 @@ ol {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
+  background: linear-gradient(90deg, var(--green-500), var(--green-300));
   opacity: 0;
   transition: opacity 0.35s var(--ease-out);
 }
 .project-card:hover {
-  border-color: var(--purple-300);
+  border-color: var(--green-300);
   box-shadow: var(--shadow-lg);
   transform: translateY(-4px);
 }
@@ -793,14 +793,14 @@ ol {
   color: var(--text-secondary);
   line-height: 1.6;
   padding: 0.6rem 0.8rem;
-  background: var(--purple-50);
+  background: var(--green-50);
   border-radius: var(--radius-sm);
   margin-bottom: 0.7rem;
   overflow-wrap: break-word;
   word-break: break-word;
 }
 .project-card .pc-results strong {
-  color: var(--purple-700);
+  color: var(--green-700);
 }
 .project-card .pc-tags {
   display: flex;
@@ -824,7 +824,7 @@ ol {
   transition: all 0.25s var(--ease-out);
 }
 .edu-card:hover {
-  border-color: var(--purple-300);
+  border-color: var(--green-300);
   background: #fff;
 }
 .edu-card .edu-degree {
@@ -877,15 +877,15 @@ ol {
   min-width: 0;
 }
 .cert-item:hover {
-  border-color: var(--purple-300);
-  background: var(--purple-50);
-  color: var(--purple-700);
+  border-color: var(--green-300);
+  background: var(--green-50);
+  color: var(--green-700);
 }
 .cert-item .cert-badge {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--purple-100);
+  background: var(--green-100);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -904,13 +904,13 @@ ol {
 /* Cert card full-width (ocupa 2 colunas da edu-grid) */
 .cert-card-full {
   grid-column: 1 / -1;
-  background: linear-gradient(135deg, var(--purple-50) 0%, #faf5ff 100%) !important;
-  border-color: var(--purple-200) !important;
+  background: linear-gradient(135deg, var(--green-50) 0%, #f0fdf4 100%) !important;
+  border-color: var(--green-200) !important;
 }
 
 .cert-card-full:hover {
-  border-color: var(--purple-300) !important;
-  background: linear-gradient(135deg, var(--purple-50) 0%, #faf5ff 100%) !important;
+  border-color: var(--green-300) !important;
+  background: linear-gradient(135deg, var(--green-50) 0%, #f0fdf4 100%) !important;
 }
 
 .cert-card-full .cert-card-header {
@@ -924,11 +924,11 @@ ol {
   width: 40px;
   height: 40px;
   border-radius: 10px;
-  background: var(--purple-100);
+  background: var(--green-100);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--purple-600);
+  color: var(--green-600);
   flex-shrink: 0;
 }
 
@@ -938,11 +938,11 @@ ol {
 
 .cert-card-full .cert-item {
   background: #fff;
-  border-color: var(--purple-100);
+  border-color: var(--green-100);
 }
 
 .cert-card-full .cert-item:hover {
-  background: var(--purple-50);
+  background: var(--green-50);
 }
 
 /* ============================================
@@ -964,7 +964,7 @@ ol {
   transition: all 0.3s var(--ease-out);
 }
 .behav-card:hover {
-  border-color: var(--purple-200);
+  border-color: var(--green-200);
   box-shadow: var(--shadow-sm);
   transform: translateY(-2px);
 }
@@ -996,16 +996,16 @@ ol {
   color: #fff;
 }
 .ats-section .section-label {
-  color: var(--purple-400);
+  color: var(--green-400);
 }
 .ats-section .section-label::before {
-  background: var(--purple-500);
+  background: var(--green-500);
 }
 .ats-section .section-title {
   color: #fff;
 }
 .ats-section .section-title .highlight {
-  background: linear-gradient(135deg, #c4b5fd, #a78bfa);
+  background: linear-gradient(135deg, #86efac, #4ade80);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -1023,7 +1023,7 @@ ol {
 }
 .ats-tags .tag:hover {
   background: rgba(255, 255, 255, 0.1);
-  border-color: var(--purple-500);
+  border-color: var(--green-500);
   color: #fff;
 }
 
@@ -1049,7 +1049,7 @@ ol {
   transition: all 0.3s var(--ease-out);
 }
 .pdf-float-btn:hover {
-  background: var(--purple-700);
+  background: var(--green-700);
   transform: translateY(-3px) scale(1.05);
   box-shadow: 0 8px 30px rgba(124, 58, 237, 0.45);
 }

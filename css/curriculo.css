@@ -18,7 +18,7 @@ html {
 }
 
 body {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-family: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   background: #e8ecf1;
   color: #1a1a2e;
   line-height: 1.5;
@@ -27,7 +27,7 @@ body {
 }
 
 a {
-  color: #1a56db;
+  color: #16a34a;
   text-decoration: none;
 }
 a:hover {
@@ -146,7 +146,7 @@ a:hover {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #1a56db;
+  color: #16a34a;
   margin-bottom: 0.8rem;
   padding-bottom: 0.35rem;
   border-bottom: 2px solid #dce0e8;
@@ -200,9 +200,9 @@ a:hover {
 }
 
 .tags .tag.highlight {
-  background: #eef2ff;
-  border-color: #c7d2fe;
-  color: #1a56db;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  color: #16a34a;
   font-weight: 600;
 }
 
@@ -220,7 +220,7 @@ a:hover {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #1a56db;
+  color: #16a34a;
   margin-bottom: 0.7rem;
   padding-bottom: 0.3rem;
   border-bottom: 2px solid #dce0e8;
@@ -305,7 +305,7 @@ a:hover {
 
 .exp-item ul li::before {
   content: "\2022";
-  color: #1a56db;
+  color: #16a34a;
   font-weight: 700;
   position: absolute;
   left: 0;
@@ -417,7 +417,7 @@ a:hover {
 }
 
 .top-bar .back-link:hover {
-  color: #1a56db;
+  color: #16a34a;
   text-decoration: none;
 }
 
@@ -430,7 +430,7 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-family: "Inter", sans-serif;
+  font-family: "Open Sans", sans-serif;
   font-size: 0.78rem;
   font-weight: 600;
   padding: 0.45rem 1rem;
@@ -443,9 +443,9 @@ a:hover {
 }
 
 .print-btn:hover {
-  background: #1a56db;
+  background: #16a34a;
   color: #ffffff;
-  border-color: #1a56db;
+  border-color: #16a34a;
   transform: translateY(-1px);
 }
 
