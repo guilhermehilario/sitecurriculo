@@ -16,7 +16,10 @@
   const sources = Array.from(thumbs).map(function (t) {
     const img = t.querySelector("img");
     return {
-      src: img.getAttribute("src"),
+      // Usa a versão otimizada (WebP) quando disponível, com fallback para PNG
+      src:
+        img.getAttribute("data-full") ||
+        img.getAttribute("src"),
       alt: img.getAttribute("alt") || "Captura",
     };
   });
