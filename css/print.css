@@ -50,7 +50,7 @@
   .lightbox {
     display: none;
   }
-  .project-card-featured .pc-gallery,
+  .project-card-featured .pc-carousel,
   .project-card-featured .pc-links {
     display: none;
   }
